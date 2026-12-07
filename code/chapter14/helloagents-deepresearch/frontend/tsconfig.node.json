@@ -1,0 +1,9 @@
+{
+  "compilerOptions": {
+    "composite": false,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "allowSyntheticDefaultImports": false
+  },
+  "include": ["vite.config.ts"]
+}
